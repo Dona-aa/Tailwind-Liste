@@ -1,3 +1,10 @@
+<script>
+  import women1 from '$lib/assets/women1.jpg';
+  import women2 from '$lib/assets/women2.jpg';
+  import man1 from '$lib/assets/man1.jpg';
+  import man2 from '$lib/assets/man2.jpg';
+</script>
+
 <div class="max-w-5xl mx-auto mt-5">
  
     <div class="flex justify-between items-center pb-5">
@@ -28,7 +35,7 @@
           <tr>
             <td class="p-3">3</td>
             <td class="p-3 flex items-center gap-3">
-              <img src="" class="w-8 h-8 rounded-full">
+              <img src={women1} class="w-8 h-8 rounded-full">
               Besique Monroe
             </td>
             <td class="p-3">Administrator</td>
@@ -41,7 +48,7 @@
           <tr>
             <td class="p-3">7</td>
             <td class="p-3 flex items-center gap-3">
-              <img src="" class="w-8 h-8 rounded-full">
+              <img src={man1} class="w-8 h-8 rounded-full">
               James Cavier
             </td>
             <td class="p-3">Author</td>
@@ -54,7 +61,7 @@
           <tr>
             <td class="p-3">12</td>
             <td class="p-3 flex items-center gap-3">
-              <img src="" class="w-8 h-8 rounded-full">
+              <img src={man2} class="w-8 h-8 rounded-full">
               Elvis Son
             </td>
             <td class="p-3">Editor</td>
@@ -67,7 +74,7 @@
           <tr>
             <td class="p-3">66</td>
             <td class="p-3 flex items-center gap-3">
-              <img src="" class="w-8 h-8 rounded-full">
+              <img src={women2} class="w-8 h-8 rounded-full">
               Dana White
             </td>
             <td class="p-3">Administrator</td>
